@@ -9,11 +9,11 @@ namespace ObfuscatorCSharp
     {
         public static void Main(string[] args)
         {
-            MSBuildLocator.RegisterDefaults();
+            //MSBuildLocator.RegisterDefaults();
 
             Console.WriteLine("Do you want to obfuscate one file or a project? \nY/N");
             
-            bool mode = Console.ReadLine().Equals("Y") ? true : false;
+            bool mode = Console.ReadLine().Equals("Y") ? false : true;
 
             Console.WriteLine("Enter the input file path");
 
