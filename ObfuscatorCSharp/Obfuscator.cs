@@ -99,9 +99,9 @@ namespace ObfuscatorCSharp
 
             foreach (var filePath in sourceFiles)
             {
-                var tree = fileToTree[filePath]; // ← тот же объект, что в компиляции!
+                var tree = fileToTree[filePath];
                 var root = tree.GetRoot();
-                var model = compilation.GetSemanticModel(tree); // ✅ Теперь работает!
+                var model = compilation.GetSemanticModel(tree);
 
                 var rewriter = new ObfuscatingRewriter(model, _renamedSymbols, _aesKey, _random);
                 var newRoot = rewriter.Visit(root);

@@ -119,7 +119,6 @@ namespace ObfuscatorCSharp
 
         private StatementSyntax GenerateJunkCode()
         {
-            // Создаём: if (DateTime.Now % 2 == 3) { int __junk123 = 456; }
             var dateTimeNow = SyntaxFactory.MemberAccessExpression(
                 SyntaxKind.SimpleMemberAccessExpression,
                 SyntaxFactory.IdentifierName("global::System.DateTime"),
